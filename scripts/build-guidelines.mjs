@@ -326,13 +326,25 @@ const { data } = await stuur('Page.printToPDF', {
   marginTop: 0.79, marginBottom: 0.71, marginLeft: 0.71, marginRight: 0.71,
 });
 
+/* Chrome stempelt de bouwtijd in /CreationDate en /ModDate. Daardoor zou het
+   PDF bij elke build andere bytes krijgen zonder dat de inhoud verandert, en
+   dat vervuilt de git-historie met binaire ruis. We pinnen beide op de datum
+   van de tokens: even lang, dus de xref-offsets blijven kloppen, en het PDF is
+   byte-stabiel zolang het document niet wijzigt. */
+let pdf = Buffer.from(data, 'base64');
+const stempel = `D:${T.meta.date.replace(/-/g, '')}000000+00'00'`;
+pdf = Buffer.from(
+  pdf.toString('latin1').replace(/D:\d{14}\+00'00'/g, stempel),
+  'latin1',
+);
+
 const pdfPad = resolve(ROOT, 'dist/brand-guidelines.pdf');
-writeFileSync(pdfPad, Buffer.from(data, 'base64'));
+writeFileSync(pdfPad, pdf);
 
 ws.close();
 await fetch(`http://localhost:${POORT}/json/close/${tab.id}`).catch(() => {});
 chrome.kill();
 unlinkSync(tmpHtml);
 
-const kb = Math.round(Buffer.from(data, 'base64').length / 1024);
+const kb = Math.round(pdf.length / 1024);
 console.log(`dist/brand-guidelines.pdf        v${T.meta.version}, ${kb} kB`);
