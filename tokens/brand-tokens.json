@@ -63,6 +63,14 @@
       "warning": "#F59E0B",
       "error":   "#DC2626"
     },
+    "status": {
+      "amberInk":  "#8A5300",
+      "amber50":   "#FDECC8",
+      "amber200":  "#F6DCA0",
+      "errorInk":  "#A01B1B",
+      "error50":   "#FDE8E8",
+      "error200":  "#F6CACA"
+    },
     "semantic": {
       "light": {
         "bg":     { "page": "#FFFFFF", "surface": "#FAFAFA", "elevated": "#F4F4F5", "accent": "#F1F0F9", "dark": "#0B0930" },
@@ -130,6 +138,8 @@
     { "family": "Kode Mono",      "weight": 500, "style": "normal", "file": "kode-mono-500.woff2" },
     { "family": "Kode Mono",      "weight": 600, "style": "normal", "file": "kode-mono-600.woff2" }
   ],
+
+  "rgbTriplets": ["brand.indigo", "brand.green", "neutral.cream", "indigo.900"],
 
   "spacing": {
     "0":  0,

@@ -120,6 +120,14 @@
   --color-warning: #F59E0B;
   --color-error: #DC2626;
 
+  /* --- Status-tinten (alert-vlakken, badges) — bron: portal-tokens.json v1.0 --- */
+  --color-amber-ink: #8A5300;
+  --color-amber-50: #FDECC8;
+  --color-amber-200: #F6DCA0;
+  --color-error-ink: #A01B1B;
+  --color-error-50: #FDE8E8;
+  --color-error-200: #F6CACA;
+
   /* --- Semantische rollen (light-theme default) --- */
   --color-bg-page: #FFFFFF;
   --color-bg-surface: #FAFAFA;
@@ -211,6 +219,12 @@
   --shadow-sm: 0 1px 2px 0 rgba(11, 9, 48, 0.05);
   --shadow-md: 0 4px 6px -1px rgba(11, 9, 48, 0.08), 0 2px 4px -2px rgba(11, 9, 48, 0.06);
   --shadow-lg: 0 10px 15px -3px rgba(11, 9, 48, 0.08), 0 4px 6px -4px rgba(11, 9, 48, 0.06);
+
+  /* --- RGB-tripletten voor rgba()-varianten --- */
+  --color-brand-indigo-rgb: 27, 20, 100;
+  --color-brand-green-rgb: 27, 255, 100;
+  --color-cream-rgb: 245, 241, 232;
+  --color-indigo-900-rgb: 11, 9, 48;
 
   /* --- Layout: max-breedtes --- */
   --layout-max-width-prose: 65ch;

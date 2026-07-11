@@ -18,6 +18,11 @@
    .container--narrow dense content (1000) — portal-dashboards en tabellen
    Beide delen dezelfde gutter, zodat de linker- en rechterrand van
    de twee sites exact op elkaar liggen. */
+
+/* Reserveer altijd de scrollbalk-ruimte. Zonder dit verspringt de
+   gecentreerde container tussen korte en lange pagina's — en liggen de
+   gutters van de website en de portal een paar pixels uit elkaar. */
+html { scrollbar-gutter: stable; }
 .container {
   width: 100%;
   max-width: var(--container-max);

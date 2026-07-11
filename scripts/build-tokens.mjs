@@ -64,6 +64,12 @@ for (const [k, v] of Object.entries(T.color.neutral)) {
 kop('Functioneel');
 for (const [k, v] of Object.entries(T.color.functional)) decl(`color-${k}`, v);
 
+kop('Status-tinten (alert-vlakken, badges) — bron: portal-tokens.json v1.0');
+for (const [k, v] of Object.entries(T.color.status)) {
+  // "amber50" → "amber-50", "errorInk" → "error-ink"
+  decl(`color-${kebab(k).replace(/([a-z])(\d)/g, '$1-$2')}`, v);
+}
+
 kop('Semantische rollen (light-theme default)');
 for (const [groep, rollen] of Object.entries(T.color.semantic.light)) {
   for (const [rol, v] of Object.entries(rollen)) {
@@ -97,6 +103,22 @@ for (const [k, v] of Object.entries(T.radius)) decl(`radius-${k}`, v);
 
 kop('Shadows (sober, low-elevation)');
 for (const [k, v] of Object.entries(T.shadow)) decl(`shadow-${k}`, v);
+
+/* rgb-tripletten: voor rgba()-varianten (overlays, tekst-op-donker met alpha).
+   Zonder deze tokens sluipen er rauwe rgba(27,20,100,.06)-literals in de
+   site-CSS, en dat is precies de drift die we hier uitbannen. */
+kop('RGB-tripletten voor rgba()-varianten');
+const hexNaarRgb = (hex) => {
+  const h = hex.replace('#', '');
+  return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)).join(', ');
+};
+for (const pad of T.rgbTriplets) {
+  const [groep, sleutel] = pad.split('.');
+  const hex = T.color[groep][sleutel];
+  if (!hex) throw new Error(`rgbTriplets: onbekend pad "${pad}"`);
+  const naam = groep === 'brand' ? `color-brand-${sleutel}` : /^\d+$/.test(sleutel) ? `color-${groep}-${sleutel}` : `color-${sleutel}`;
+  decl(`${naam}-rgb`, hexNaarRgb(hex));
+}
 
 kop('Layout: max-breedtes');
 for (const [k, v] of Object.entries(T.layout.maxWidth)) decl(`layout-max-width-${k}`, v);
