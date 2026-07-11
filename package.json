@@ -5,7 +5,10 @@
   "description": "Stedior brand tokens — bron van waarheid voor stedior.nl en demo.stedior.nl",
   "type": "module",
   "scripts": {
-    "build": "node scripts/build-tokens.mjs",
-    "link": "bash scripts/link-brand.sh"
+    "build": "node scripts/build-tokens.mjs && node scripts/build-guidelines.mjs",
+    "tokens": "node scripts/build-tokens.mjs",
+    "guidelines": "node scripts/build-guidelines.mjs",
+    "link": "bash scripts/link-brand.sh",
+    "sync-onedrive": "bash scripts/sync-onedrive.sh"
   }
 }

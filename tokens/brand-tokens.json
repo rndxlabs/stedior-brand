@@ -6,11 +6,23 @@
     "date": "2026-07-11",
     "source": "brand-guidelines.md v0.3 (01 Brand assets/v1) — kleuren en typografie ongewijzigd t.o.v. v0.2",
     "notes": "BRON VAN WAARHEID. dist/*.css wordt hieruit gegenereerd (npm run build) en is een artefact: niet met de hand bewerken. Canonical brand-green is #1BFF64. Indigo is #1B1464. Mono is Kode Mono. Tekst op donker is cream. Hover van de primaire knop is indigo-500 (brand.primaryHover) — nooit een schaal-stop hardcoden in een site-stylesheet.",
-    "changelog": {
-      "0.3": "Layout-containers toegevoegd (container.max 1320px / container.narrow 1000px / gutter), font-face-manifest toegevoegd (self-hosted woff2), neutral.cream gepromoveerd uit portal-tokens + website-CSS naar één bron, semantic text.onDark toegevoegd. Geen kleur- of typografie-waarde gewijzigd. Cream en de indigo-500-hover zijn parallel vastgelegd in brand-guidelines.md v0.3, zodat tokens en guidelines hetzelfde zeggen.",
-      "0.2": "Mono van IBM Plex Mono naar Kode Mono.",
-      "0.1": "Initieel."
-    }
+    "changelog": [
+      {
+        "version": "0.3",
+        "date": "2026-07-11",
+        "text": "**De guidelines en de tokens zijn één repo geworden** (`stedior-brand`), met deze JSON als bron. De tabellen in de guidelines worden voortaan gegenereerd, zodat document en tokens niet meer uit elkaar kunnen lopen. **`cream` (`#F5F1E8`) opgenomen als canonieke neutraal** en als default voor tekst op donkere vlakken: cream werd al gebruikt op stedior.nl en in de portal, maar stond in geen enkele bron. **Hover van de primaire knop gecorrigeerd van `indigo-800` naar `indigo-500`**: de kleurtabel en deze JSON zeiden al `indigo-500`, alleen §6.4 was de afwijker. Verder: container-tokens (1320 / 1000 / gedeelde gutter), een font-face-manifest voor de self-hosted woff2's, en status-tinten uit `portal-tokens.json`. Aanleiding: de token-unificatie van website en portal, waarbij `#110D40` uit de website-CSS is verwijderd — een tint die in geen enkele brand-bron voorkwam."
+      },
+      {
+        "version": "0.2",
+        "date": "2026-06-17",
+        "text": "Mono-font gewijzigd van IBM Plex Mono naar **Kode Mono** (waarop het wordmark is gebaseerd; sluit aan op de live site en de Obsidian Typografie-note). Tailwind-preset toegevoegd."
+      },
+      {
+        "version": "0.1",
+        "date": "2026-05-22",
+        "text": "Initiële versie. Kleuren afgeleid uit de SVG-bronnen. Typografie-aanbeveling: IBM Plex Sans. Canonical groen: `#1BFF64`."
+      }
+    ]
   },
 
   "color": {
@@ -140,6 +152,75 @@
   ],
 
   "rgbTriplets": ["brand.indigo", "brand.green", "neutral.cream", "indigo.900"],
+
+  "docs": {
+    "_": "Proza en afgeleide data die bij de tokens hoort. brand-guidelines.md wordt hier deels uit gegenereerd (npm run guidelines), zodat het document en de tokens niet uit elkaar kunnen lopen. Wat een machine kan weten (hex, RGB, contrast, type-scale) staat hier; het waarom staat handgeschreven in de guidelines.",
+
+    "cmyk": {
+      "indigo": "100, 95, 0, 25",
+      "green":  "75, 0, 80, 0"
+    },
+
+    "usage": {
+      "indigo": {
+        "50":  "subtiele page-background, callout-vlakken",
+        "100": "dividers, card-borders",
+        "200": "disabled, muted",
+        "300": "secundaire iconografie",
+        "400": "links, accent-tekst op licht",
+        "500": "hover-state primair",
+        "600": "actieve-state primair",
+        "700": "**brand**",
+        "800": "donker vlak, deep-mode background",
+        "900": "near-black met indigo-ondertoon; het donkere anker van website en portal"
+      },
+      "green": {
+        "50":  "success-background, subtiele highlight",
+        "100": "tag-background",
+        "200": "disabled-accent",
+        "300": "hover-state op donkere achtergrond",
+        "400": "**brand-accent**",
+        "500": "hover op licht",
+        "600": "actieve-state",
+        "700": "accent-tekst op licht",
+        "800": "deep-mode accent; groene tekst op wit (AA)",
+        "900": "near-black-met-groene-ondertoon"
+      },
+      "neutral": {
+        "white": "page-background standaard",
+        "50":  "off-white-page-background",
+        "100": "card-background",
+        "200": "dividers",
+        "300": "borders",
+        "400": "placeholder, disabled-tekst",
+        "500": "secundaire tekst",
+        "600": "body op donkere accenten",
+        "700": "body-tekst (donkerder dan default)",
+        "800": "display-tekst alternatief",
+        "900": "near-black, code-tekst",
+        "black": "alleen voor pure-zwart-gevallen, normaal `neutral-900`",
+        "cream": "**tekst en wordmerk op donkere indigo-vlakken**"
+      },
+      "functional": {
+        "success": "bevestiging, op-schema-status",
+        "info":    "neutrale melding, toelichting",
+        "warning": "aandacht, open punt",
+        "error":   "fout, vertraging, kritiek"
+      }
+    },
+
+    "contrast": [
+      { "label": "Body-tekst op wit",              "fg": "neutral.700", "bg": "neutral.white", "rol": "body" },
+      { "label": "Heading indigo op wit",          "fg": "indigo.700",  "bg": "neutral.white", "rol": "body" },
+      { "label": "Wit op primaire knop",           "fg": "neutral.white", "bg": "indigo.700",  "rol": "body" },
+      { "label": "Wit op primaire knop (hover)",   "fg": "neutral.white", "bg": "indigo.500",  "rol": "body" },
+      { "label": "Indigo-900 op accent-knop",      "fg": "indigo.900",  "bg": "green.400",     "rol": "body" },
+      { "label": "Cream op indigo-900",            "fg": "neutral.cream", "bg": "indigo.900",  "rol": "body" },
+      { "label": "Cream op indigo-700",            "fg": "neutral.cream", "bg": "indigo.700",  "rol": "body" },
+      { "label": "Groene tekst op wit",            "fg": "green.800",   "bg": "neutral.white", "rol": "body" },
+      { "label": "Merk-groen als tekst op wit",    "fg": "green.400",   "bg": "neutral.white", "rol": "body" }
+    ]
+  },
 
   "spacing": {
     "0":  0,
