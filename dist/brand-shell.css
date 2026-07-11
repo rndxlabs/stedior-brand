@@ -90,10 +90,13 @@ html { scrollbar-gutter: stable; }
   cursor: pointer;
   transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
+/* Hover verwijst naar het TOKEN, niet naar een schaal-stop. De hover-state
+   van de primaire knop is een merkbeslissing die in brand-tokens.json hoort;
+   hier alleen de verwijzing, zodat hij nooit los kan drijven. */
 .cta:hover,
 .cta.is-active {
-  background: var(--color-indigo-900);
-  border-color: var(--color-indigo-900);
+  background: var(--color-brand-primary-hover);
+  border-color: var(--color-brand-primary-hover);
 }
 
 .cta__arrow {

@@ -3,6 +3,33 @@
 Bron van waarheid voor de visuele identiteit van Stedior. Wordt geconsumeerd door
 `stedior-website` (stedior.nl) en `stedior-portal` (demo.stedior.nl).
 
+---
+
+## ⛔ NIET DEPLOYBAAR — lees dit eerst
+
+**De sites zijn in deze staat niet te deployen. Wie nu pusht en Netlify laat bouwen,
+krijgt een stedior.nl en een demo.stedior.nl zónder CSS, zónder fonts en zónder logo.**
+
+Reden: beide sites verwachten hun tokens, fonts en wordmerk op `/brand/…`. Dat pad is nu
+een **symlink** naar deze repo, en die symlink staat in `.gitignore` van beide sites. Er
+gaat dus niets van `/brand/` mee in een push, en op Netlify bestaat het pad niet.
+
+Dit is bewust: fase A is lokaal. De koppeling wordt pas echt in fase B.
+
+**Fase B — de enige route naar een werkende deploy** (zie ook het stappenplan verderop):
+
+1. Deze repo als GitHub-repo aanmaken en pushen.
+2. In `website/` en `portal/`: symlink weg, `brand/` uit `.gitignore` halen,
+   `git submodule add <remote-url> brand`.
+3. In Netlify, bij **beide** sites: *Git submodules* aanzetten in de build-instellingen,
+   en de deploy-key van deze repo toevoegen. Zonder die twee stappen checkt Netlify de
+   submodule niet uit en is het resultaat hetzelfde als hierboven: een site zonder CSS.
+4. Deploy-preview draaien en controleren vóór productie.
+
+Tot dat allemaal staat: **lokaal werken, niet pushen.**
+
+---
+
 ## Regel nummer één
 
 **`tokens/brand-tokens.json` is de bron. Alles in `dist/` is een artefact.**
