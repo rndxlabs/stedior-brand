@@ -1,0 +1,40 @@
+/* ============================================================
+   Stedior Brand — basis-typografie (optioneel) — v0.3, 2026-07-11
+
+   GEGENEREERD BESTAND. NIET MET DE HAND BEWERKEN.
+   Bron: tokens/brand-tokens.json  →  npm run build
+   ============================================================ */
+
+/* Element-defaults uit brand-guidelines.md §3. Bewust NIET
+   geïmporteerd door stedior.nl of de portal: die zetten hun eigen
+   basis-typografie (website editorial 17px, portal dense 15px).
+   Beschikbaar voor nieuwe uitingen die op nul beginnen. */
+
+body {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-body);
+  color: var(--color-text-body);
+  background-color: var(--color-bg-page);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-sans);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-snug);
+  color: var(--color-text-primary);
+}
+
+h1 { font-size: var(--font-size-4xl); }
+h2 { font-size: var(--font-size-3xl); }
+h3 { font-size: var(--font-size-2xl); }
+h4 { font-size: var(--font-size-xl); font-weight: var(--font-weight-medium); }
+h5 { font-size: var(--font-size-lg); font-weight: var(--font-weight-medium); }
+h6 { font-size: var(--font-size-base); font-weight: var(--font-weight-medium); }
+
+code, kbd, samp, pre, .mono { font-family: var(--font-family-mono); }
+
+a { color: var(--color-text-link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: var(--color-text-link-hover); }
