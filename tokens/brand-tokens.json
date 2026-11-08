@@ -2,11 +2,16 @@
   "$schema": "https://schemas.stedior.nl/brand-tokens/0.1",
   "meta": {
     "name": "Stedior Brand Tokens",
-    "version": "0.3",
+    "version": "0.4",
     "date": "2026-07-11",
     "source": "brand-guidelines.md v0.3 (01 Brand assets/v1) — kleuren en typografie ongewijzigd t.o.v. v0.2",
-    "notes": "BRON VAN WAARHEID. dist/*.css wordt hieruit gegenereerd (npm run build) en is een artefact: niet met de hand bewerken. Canonical brand-green is #1BFF64. Indigo is #1B1464. Mono is Kode Mono. Tekst op donker is cream. Hover van de primaire knop is indigo-500 (brand.primaryHover) — nooit een schaal-stop hardcoden in een site-stylesheet.",
+    "notes": "BRON VAN WAARHEID. dist/*.css wordt hieruit gegenereerd (npm run build) en is een artefact: niet met de hand bewerken. Canonical brand-green is #1BFF64. Indigo is #1B1464. Mono is Kode Mono. Tekst op donker is cream. De KNOP heeft sinds v0.4 een eigen semantische rol (`action`) en is losgekoppeld van `brand.primary`: de knop is indigo-900, de merkkleur indigo-700 komt terug als hover. Knopmaat staat in `control` — nooit een maat per pagina zetten.",
     "changelog": [
+      {
+        "version": "0.4",
+        "date": "2026-07-11",
+        "text": "**De knop heeft een eigen semantische rol gekregen: `action`** (`bg` = indigo-900 `#0B0930`, `bgHover` = indigo-700 `#1B1464`, `bgActive` = indigo-600, `text` = wit). Daarvoor gebruikte de knop `brand.primary`, dezelfde rol als koppen en links. Daardoor kon de knopkleur niet wijzigen zonder de hele typografie mee te trekken. De knop is nu de tint van de footer (indigo-900, het donkere anker van de site) en de merkkleur indigo-700 komt terug als hover-state. Besloten door Murat, 2026-07-11. **Knopmaat is een token geworden: `control`** (hoogte 44px, padding-inline 26px, tekst 15px). Aanleiding: dezelfde knop met dezelfde tekst stond in vier maten op de home (39/53/57/68px), omdat er twee maat-modifiers (`.cta--sm`, `.cta--lg`) plus een losse pagina-padding bestonden. Die zijn vervallen. 44px is de WCAG 2.5.5-ondergrens voor aanraakdoelen."
+      },
       {
         "version": "0.3",
         "date": "2026-07-11",
@@ -88,13 +93,15 @@
         "bg":     { "page": "#FFFFFF", "surface": "#FAFAFA", "elevated": "#F4F4F5", "accent": "#F1F0F9", "dark": "#0B0930" },
         "text":   { "primary": "#18181B", "body": "#3F3F46", "secondary": "#71717A", "muted": "#A1A1AA", "onBrand": "#FFFFFF", "onDark": "#F5F1E8", "onAccent": "#0B0930", "link": "#1B1464", "linkHover": "#3E3290" },
         "border": { "subtle": "#E4E4E7", "strong": "#D4D4D8", "divider": "#E4E4E7" },
-        "brand":  { "primary": "#1B1464", "primaryHover": "#3E3290", "primaryActive": "#2A2079", "accent": "#1BFF64", "accentHover": "#08E84D", "accentActive": "#00C53D" }
+        "brand":  { "primary": "#1B1464", "primaryHover": "#3E3290", "primaryActive": "#2A2079", "accent": "#1BFF64", "accentHover": "#08E84D", "accentActive": "#00C53D" },
+        "action": { "bg": "#0B0930", "bgHover": "#1B1464", "bgActive": "#2A2079", "text": "#FFFFFF" }
       },
       "dark": {
         "bg":     { "page": "#0B0930", "surface": "#14104D", "elevated": "#1B1464", "accent": "#14104D", "dark": "#0B0930" },
         "text":   { "primary": "#FFFFFF", "body": "#F4F4F5", "secondary": "#D4D4D8", "muted": "#A1A1AA", "onBrand": "#FFFFFF", "onDark": "#F5F1E8", "onAccent": "#0B0930", "link": "#1BFF64", "linkHover": "#5BFF8C" },
         "border": { "subtle": "#1B1464", "strong": "#2A2079", "divider": "#1B1464" },
-        "brand":  { "primary": "#1B1464", "primaryHover": "#3E3290", "primaryActive": "#2A2079", "accent": "#1BFF64", "accentHover": "#08E84D", "accentActive": "#00C53D" }
+        "brand":  { "primary": "#1B1464", "primaryHover": "#3E3290", "primaryActive": "#2A2079", "accent": "#1BFF64", "accentHover": "#08E84D", "accentActive": "#00C53D" },
+        "action": { "bg": "#F5F1E8", "bgHover": "#FFFFFF", "bgActive": "#E4E4E7", "text": "#0B0930" }
       }
     }
   },
@@ -212,8 +219,8 @@
     "contrast": [
       { "label": "Body-tekst op wit",              "fg": "neutral.700", "bg": "neutral.white", "rol": "body" },
       { "label": "Heading indigo op wit",          "fg": "indigo.700",  "bg": "neutral.white", "rol": "body" },
-      { "label": "Wit op primaire knop",           "fg": "neutral.white", "bg": "indigo.700",  "rol": "body" },
-      { "label": "Wit op primaire knop (hover)",   "fg": "neutral.white", "bg": "indigo.500",  "rol": "body" },
+      { "label": "Wit op primaire knop",           "fg": "neutral.white", "bg": "indigo.900",  "rol": "body" },
+      { "label": "Wit op primaire knop (hover)",   "fg": "neutral.white", "bg": "indigo.700",  "rol": "body" },
       { "label": "Indigo-900 op accent-knop",      "fg": "indigo.900",  "bg": "green.400",     "rol": "body" },
       { "label": "Cream op indigo-900",            "fg": "neutral.cream", "bg": "indigo.900",  "rol": "body" },
       { "label": "Cream op indigo-700",            "fg": "neutral.cream", "bg": "indigo.700",  "rol": "body" },
@@ -253,6 +260,14 @@
     "sm": "0 1px 2px 0 rgba(11, 9, 48, 0.05)",
     "md": "0 4px 6px -1px rgba(11, 9, 48, 0.08), 0 2px 4px -2px rgba(11, 9, 48, 0.06)",
     "lg": "0 10px 15px -3px rgba(11, 9, 48, 0.08), 0 4px 6px -4px rgba(11, 9, 48, 0.06)"
+  },
+
+  "control": {
+    "height":        "44px",
+    "paddingInline": "26px",
+    "fontSize":      "15px",
+    "gap":           "10px",
+    "iconSize":      "16px"
   },
 
   "layout": {

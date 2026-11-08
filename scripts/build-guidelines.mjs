@@ -132,14 +132,20 @@ const blokken = {
     return ['| Token | Px | Rem |', '|---|---|---|', ...rijen].join('\n');
   },
 
+  /* De primaire knop leest uit de rol `action`, niet uit `brand.primary`. Die
+     twee waren dezelfde token; sinds v0.4 niet meer. Stond hier `brand.primary`
+     blijven staan, dan zou het document een knopkleur documenteren die de code
+     niet gebruikt — precies de drift die deze generator moet uitsluiten. */
   knoppen: () => {
     const s = T.color.semantic.light;
     const r = (rol, achter, tekst, hover) =>
       `| ${rol} | ${swatch(achter)} \`${achter}\` | ${swatch(tekst)} \`${tekst}\` | ${swatch(hover)} \`${hover}\` | ${contrast(tekst, achter).toFixed(2).replace('.', ',')}:1 |`;
     return [
+      `Eén maat: hoogte \`${T.control.height}\`, padding-inline \`${T.control.paddingInline}\`, tekst \`${T.control.fontSize}\`, gewicht medium. Dat is de WCAG 2.5.5-ondergrens voor aanraakdoelen. Er zijn geen maatvarianten.`,
+      '',
       '| Knop | Achtergrond | Tekst | Hover | Contrast |',
       '|---|---|---|---|---|',
-      r('Primair (`.cta`)', s.brand.primary, s.text.onBrand, s.brand.primaryHover),
+      r('Primair (`.cta`)', s.action.bg, s.action.text, s.action.bgHover),
       r('Accent (`.cta--accent`), max 1 per pagina', s.brand.accent, s.text.onAccent, s.brand.accentHover),
       `| Secundair (\`.cta--ghost\`) | transparant | ${swatch(s.brand.primary)} \`${s.brand.primary}\` | outline → \`${s.brand.primary}\` | ${contrast(s.brand.primary, s.bg.page).toFixed(2).replace('.', ',')}:1 |`,
     ].join('\n');

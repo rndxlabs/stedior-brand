@@ -120,6 +120,13 @@ for (const pad of T.rgbTriplets) {
   decl(`${naam}-rgb`, hexNaarRgb(hex));
 }
 
+/* Knop- en veldmaat. Eén maat, in de tokens, want de vorige ronde had
+   dezelfde knop in vier maten op één pagina staan: twee maat-modifiers plus
+   een losse pagina-padding. Wie hier een maat nodig heeft die hier niet
+   staat, heeft geen nieuwe knop nodig maar een gesprek. */
+kop('Controls: knop- en veldmaat (WCAG 2.5.5: aanraakdoel ≥ 44px)');
+for (const [k, v] of Object.entries(T.control)) decl(`control-${kebab(k)}`, v);
+
 kop('Layout: max-breedtes');
 for (const [k, v] of Object.entries(T.layout.maxWidth)) decl(`layout-max-width-${k}`, v);
 
