@@ -93,7 +93,7 @@ Zinc-gebaseerde grijswaarden, warm-neutraal. Voor body-tekst, secundaire UI, div
 | ![](data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2226%22%20height%3D%2214%22%3E%3Crect%20width%3D%2226%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23F5F1E8%22%20stroke%3D%22%23D4D4D8%22%2F%3E%3C%2Fsvg%3E) | `cream` | `#F5F1E8` | **tekst en wordmerk op donkere indigo-vlakken** |
 <!-- /gen -->
 
-**Cream** is de enige warme neutraal in het palet en heeft één taak: leesbare tekst op `indigo-700` of `indigo-900`. Puur wit op die vlakken is hard en klinisch; cream houdt donkere secties leesbaar zonder ze koud te maken. Gebruik cream nooit als paginabackground en nooit op licht — daar is het onleesbaar. De contrastverhoudingen staan in §2.7.
+**Cream** is de enige warme neutraal in het palet en heeft één taak: leesbare tekst op `indigo-700` of `indigo-900`. Puur wit op die vlakken is hard en klinisch; cream houdt donkere secties leesbaar zonder ze koud te maken. Gebruik cream nooit als paginabackground en nooit op licht — daar is het onleesbaar. Eén uitzondering: op de website mag cream een vlak zijn (zie §2.6). De contrastverhoudingen staan in §2.7.
 
 ### 2.5 Functionele kleuren
 
@@ -115,6 +115,7 @@ Voor data-visualisatie, alerts, status-indicatoren.
 - Groen is accent, niet body. Nooit lange tekst in `green-400`. Moet groen tóch tekst zijn op wit, gebruik dan `green-800`.
 - Tekst op merk-groen is altijd `indigo-900`, nooit wit.
 - Indigo en groen samen mogen, maar laat een neutrale rustlaag aanwezig zijn (wit of grijs). Vermijd indigo-vlak met groen-vlak ernaast zonder ademruimte.
+- **Uitzondering voor de website: cream als vlak** (akkoord Murat, 2026-11-27). Op stedior.nl mag `cream` een rand-tot-rand sectievlak zijn, met tekst en koppen in `brand-indigo` (14,00:1, AAA) en het accent in indigo, niet in groen. Een cream vlak raakt nooit een ander licht vlak (`white`, `neutral-50`): twee vlakken die elkaar raken zijn altijd een licht en een donker vlak. Verder blijft de regel staan: cream is geen paginabackground en geen tekstkleur op licht. De tokens veranderen hiervoor niet.
 
 ### 2.7 Contrast
 
