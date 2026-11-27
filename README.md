@@ -30,6 +30,10 @@ Tot dat allemaal staat: **lokaal werken, niet pushen.**
 
 ---
 
+## Huisstijl v1: het blauwe uur
+
+`v1` is de nieuwe huisstijl van Stedior (besluit Murat, 2026-11-27): bron `tokens/v1/brand-tokens.json`, gegenereerd naar `dist/v1/brand-tokens.css` door `scripts/build-tokens-v1.mjs` (draait mee in `npm run build`), met de lettertypes in `fonts/v1/` en het logo in `logo/v1/`. De nieuwe pagina's van de website gebruiken hem. De bestanden in de root (`tokens/`, `dist/`, `fonts/`, `logo/`, `guidelines/`, v0.4) blijven gelden voor de portal, de documenten en `/projectmonitor` tot die om zijn.
+
 ## Regel nummer één
 
 **`tokens/brand-tokens.json` is de bron. Alles in `dist/` is een artefact.**

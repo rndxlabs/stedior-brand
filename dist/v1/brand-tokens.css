@@ -1,0 +1,118 @@
+/* ============================================================
+   Stedior het blauwe uur: tokens, v1.0, 2026-11-27
+
+   GEGENEREERD BESTAND. NIET MET DE HAND BEWERKEN.
+   Bron: tokens/v1/brand-tokens.json  →  npm run build
+   ============================================================ */
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../../fonts/v1/SourceSerif4-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../../fonts/v1/SourceSerif4-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Sofia Sans";
+  font-style: normal;
+  font-weight: 1 1000;
+  font-display: swap;
+  src: url("../../fonts/v1/SofiaSans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Sofia Sans";
+  font-style: normal;
+  font-weight: 1 1000;
+  font-display: swap;
+  src: url("../../fonts/v1/SofiaSans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  /* kleur */
+  --nacht: #06142B;
+  --avondblauw: #0D3B7A;
+  --gloed: #F4A236;
+  --gloed-licht: #FFBB5C;
+  --mist: #EDF1F6;
+  --wit: #FFFFFF;
+  --leisteen: #3A4763;
+  --lijn: #D5DCE6;
+  --lijn-op-mist: rgba(6, 20, 43, 0.24);
+  --lijn-op-donker: rgba(255, 255, 255, 0.42);
+  --lijn-op-donker-zacht: rgba(255, 255, 255, 0.18);
+  --rand-op-donker: rgba(255, 255, 255, 0.6);
+  --tekst-op-donker: rgba(255, 255, 255, 0.88);
+  --tekst-op-donker-zacht: rgba(255, 255, 255, 0.78);
+  --tekst-op-beeld: rgba(255, 255, 255, 0.92);
+  /* ruimte */
+  --ruimte-1: 6px;
+  --ruimte-2: 14px;
+  --ruimte-3: 24px;
+  --ruimte-4: 28px;
+  --ruimte-5: 40px;
+  --ruimte-6: 64px;
+  --ruimte-7: 80px;
+  --ruimte-8: 160px;
+  /* hoeken */
+  --recht: 0px;
+  --pil: 999px;
+  --rond: 50%;
+  /* vloeiend */
+  --marge: clamp(24px, 5.5vw, 80px);
+  --sectie: clamp(88px, 11vw, 160px);
+  --kop-tot-inhoud: clamp(48px, 5.5vw, 80px);
+  --goot: clamp(32px, 4.4vw, 64px);
+  --rij: clamp(28px, 3.2vw, 44px);
+  --rij-klein: clamp(24px, 2.8vw, 36px);
+  --maat-kop-hero: clamp(46px, 7.4vw, 106px);
+  --maat-kop-pagina: clamp(40px, 5.6vw, 80px);
+  --maat-kop-slot: clamp(34px, 4.3vw, 62px);
+  --maat-stelling: clamp(30px, 3.9vw, 56px);
+  --maat-kop-sectie: clamp(30px, 3.6vw, 52px);
+  --maat-kop-item: clamp(24px, 2.05vw, 30px);
+  --maat-kop-item-klein: clamp(23px, 1.9vw, 27px);
+  --maat-kop-vraag: clamp(22px, 1.8vw, 26px);
+  --maat-cijfer: clamp(44px, 5vw, 72px);
+  --maat-inleiding: clamp(17px, 1.4vw, 20px);
+  --maat-tekst: clamp(17px, 1.35vw, 19px);
+  /* maten */
+  --inhoud-max: 1440px;
+  --regel-max: 36em;
+  --raakvlak: 44px;
+  --knop-hoogte: 52px;
+  --haarlijn: 1px;
+  --lichtlijn: 3px;
+  /* letter */
+  --font-schreef: "Source Serif 4", Georgia, serif;
+  --font-schreefloos: "Sofia Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* tekststijlen: Uitspraken */
+.kop-hero { font-family: var(--font-schreef); font-size: 106px; line-height: 1; font-weight: 400; letter-spacing: -0.022em; }
+.kop-pagina { font-family: var(--font-schreef); font-size: 80px; line-height: 1.02; font-weight: 400; letter-spacing: -0.022em; }
+.kop-slot { font-family: var(--font-schreef); font-size: 62px; line-height: 1.05; font-weight: 400; letter-spacing: -0.02em; }
+.stelling { font-family: var(--font-schreef); font-size: 56px; line-height: 1.14; font-weight: 400; letter-spacing: -0.016em; }
+.kop-sectie { font-family: var(--font-schreef); font-size: 52px; line-height: 1.12; font-weight: 400; letter-spacing: -0.016em; }
+.kop-item { font-family: var(--font-schreef); font-size: 30px; line-height: 1.16; font-weight: 400; letter-spacing: -0.01em; }
+.kop-item-klein { font-family: var(--font-schreef); font-size: 27px; line-height: 1.18; font-weight: 400; letter-spacing: -0.01em; }
+.kop-vraag { font-family: var(--font-schreef); font-size: 26px; line-height: 1.22; font-weight: 400; letter-spacing: -0.01em; }
+/* tekststijlen: Feiten */
+.cijfer { font-family: var(--font-schreefloos); font-size: 72px; line-height: 1; font-weight: 300; letter-spacing: -0.02em; }
+.inleiding { font-family: var(--font-schreefloos); font-size: 20px; line-height: 1.5; font-weight: 400; }
+.tekst { font-family: var(--font-schreefloos); font-size: 19px; line-height: 1.6; font-weight: 400; }
+.tekst-klein { font-family: var(--font-schreefloos); font-size: 17px; line-height: 1.6; font-weight: 400; }
+.tekst-compact { font-family: var(--font-schreefloos); font-size: 16px; line-height: 1.5; font-weight: 400; }
+.bijschrift { font-family: var(--font-schreefloos); font-size: 15px; line-height: 1.5; font-weight: 400; }
+.knoptekst { font-family: var(--font-schreefloos); font-size: 17px; line-height: 24px; font-weight: 600; }
+.navigatietekst { font-family: var(--font-schreefloos); font-size: 17px; line-height: 24px; font-weight: 500; letter-spacing: 0.005em; }

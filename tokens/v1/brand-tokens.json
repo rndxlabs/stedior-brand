@@ -1,0 +1,471 @@
+{
+ "meta": {
+  "name": "Stedior het blauwe uur",
+  "version": "1.0",
+  "date": "2026-11-27",
+  "source": "Besluit Murat, 2026-11-27: Stedior krijgt de huisstijl het blauwe uur (Obsidian, 15 Areas/Stedior/beslissingen.md).",
+  "notes": "Bron van de huisstijl v1. dist/v1/brand-tokens.css wordt hieruit gegenereerd (npm run build) en is een artefact. De bestanden in de root (tokens/brand-tokens.json, v0.4) blijven gelden voor portal, documenten en /projectmonitor tot die om zijn."
+ },
+ "name": "Stedior het blauwe uur",
+ "version": 1,
+ "color": {
+  "themes": [
+   {
+    "id": "basis",
+    "name": "Basis"
+   }
+  ],
+  "tokens": [
+   {
+    "name": "nacht",
+    "value": "#06142B",
+    "usage": "Het donkerste vlak: beeldkop, werkveldenblok, afsluiting en voet. Ook de kleur van koppen en vette feiten op `wit` (18,4:1) en `mist` (16,2:1), en van tekst op `gloed` (8,8:1)."
+   },
+   {
+    "name": "avondblauw",
+    "value": "#0D3B7A",
+    "usage": "Het tweede donkere vlak: werkwijze en veelgestelde vragen. Op `wit` (10,9:1) en `mist` (9,6:1) de kleur van tekstlinks, pijlen en de focusrand."
+   },
+   {
+    "name": "gloed",
+    "value": "#F4A236",
+    "usage": "Het ene accent, het licht dat aangaat: het vlak van de hoofdknop, de punt in het logo, de lichtlijn op een tegel, de punt op een schakel, het plusteken bij een vraag en de focusrand op donker. Alleen als vlak, lijn of punt. Nooit als tekst en nooit als betekenisdragende lijn op `wit` of `mist` (2,1:1). Op `nacht` 8,8:1, op `avondblauw` 5,2:1."
+   },
+   {
+    "name": "gloed-licht",
+    "value": "#FFBB5C",
+    "usage": "De hoofdknop onder de muis. Tekst erop blijft `nacht` (11,0:1). Verder nergens."
+   },
+   {
+    "name": "mist",
+    "value": "#EDF1F6",
+    "usage": "Het lichte vlak dat `wit` afwisselt, en de achtergrond van een rij onder de muis."
+   },
+   {
+    "name": "wit",
+    "value": "#FFFFFF",
+    "usage": "Het basisvlak, en de kleur van koppen op `nacht` (18,4:1) en `avondblauw` (10,9:1)."
+   },
+   {
+    "name": "leisteen",
+    "value": "#3A4763",
+    "usage": "Lopende tekst en bijschriften op `wit` (9,3:1) en `mist` (8,2:1). Niet op donker."
+   },
+   {
+    "name": "lijn",
+    "value": "#D5DCE6",
+    "usage": "Haarlijn op `wit`: tussen rijen en boven een feitregel. Scheidt alleen, draagt geen betekenis (1,4:1), dus nooit als rand van een knop of veld."
+   },
+   {
+    "name": "lijn-op-mist",
+    "value": "rgba(6, 20, 43, 0.24)",
+    "usage": "Haarlijn op `mist`: boven een kolom. Scheidt alleen (1,7:1)."
+   },
+   {
+    "name": "lijn-op-donker",
+    "value": "rgba(255, 255, 255, 0.42)",
+    "usage": "Haarlijn op `nacht` (4,1:1) en `avondblauw` (3,2:1): de lijn onder schakels, tussen vragen en om het schema."
+   },
+   {
+    "name": "lijn-op-donker-zacht",
+    "value": "rgba(255, 255, 255, 0.18)",
+    "usage": "De ene scheidslijn boven de voet op `nacht`. Scheidt alleen (1,7:1)."
+   },
+   {
+    "name": "rand-op-donker",
+    "value": "rgba(255, 255, 255, 0.6)",
+    "usage": "Rand van de knop met rand, onderstreping van een witte tekstlink en de pijl van een tegel in rust, op `nacht` (7,1:1) en `avondblauw` (5,0:1)."
+   },
+   {
+    "name": "tekst-op-donker",
+    "value": "rgba(255, 255, 255, 0.88)",
+    "usage": "Lopende tekst op `nacht` (14,3:1) en `avondblauw` (8,8:1). Koppen op donker zijn `wit`."
+   },
+   {
+    "name": "tekst-op-donker-zacht",
+    "value": "rgba(255, 255, 255, 0.78)",
+    "usage": "Bijschrift, voettekst en de noot onder een schema op `nacht` (11,3:1) en `avondblauw` (7,3:1)."
+   },
+   {
+    "name": "tekst-op-beeld",
+    "value": "rgba(255, 255, 255, 0.92)",
+    "usage": "De inleiding in een beeldkop of afsluiting, over een foto met sluier. Alleen daar."
+   }
+  ]
+ },
+ "type": {
+  "fonts": [
+   {
+    "family": "Source Serif 4",
+    "file": "fonts/SourceSerif4-latin.woff2",
+    "weight": "200 900",
+    "style": "normal",
+    "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "family": "Source Serif 4",
+    "file": "fonts/SourceSerif4-latin-ext.woff2",
+    "weight": "200 900",
+    "style": "normal",
+    "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "family": "Sofia Sans",
+    "file": "fonts/SofiaSans-latin.woff2",
+    "weight": "1 1000",
+    "style": "normal",
+    "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "family": "Sofia Sans",
+    "file": "fonts/SofiaSans-latin-ext.woff2",
+    "weight": "1 1000",
+    "style": "normal",
+    "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   }
+  ],
+  "families": {
+   "schreef": "\"Source Serif 4\", Georgia, serif",
+   "schreefloos": "\"Sofia Sans\", \"Helvetica Neue\", Arial, sans-serif"
+  },
+  "groups": [
+   {
+    "name": "Uitspraken",
+    "family": "schreef",
+    "styles": [
+     {
+      "name": "kop-hero",
+      "fontSize": "106px",
+      "lineHeight": 1,
+      "fontWeight": 400,
+      "letterSpacing": "-0.022em",
+      "sample": "Ruimte op een vol net.",
+      "usage": "De ene uitspraak boven aan de home, één keer per site. Vloeiend via `maat-kop-hero`."
+     },
+     {
+      "name": "kop-pagina",
+      "fontSize": "80px",
+      "lineHeight": 1.02,
+      "fontWeight": 400,
+      "letterSpacing": "-0.022em",
+      "sample": "Netcongestie en aansluitstrategie",
+      "usage": "De h1 van elke andere pagina, in de beeldkop. Vloeiend via `maat-kop-pagina`."
+     },
+     {
+      "name": "kop-slot",
+      "fontSize": "62px",
+      "lineHeight": 1.05,
+      "fontWeight": 400,
+      "letterSpacing": "-0.02em",
+      "sample": "Eén vraagstuk, één aanspreekpunt.",
+      "usage": "De uitspraak in de afsluiting. Vloeiend via `maat-kop-slot`."
+     },
+     {
+      "name": "stelling",
+      "fontSize": "56px",
+      "lineHeight": 1.14,
+      "fontWeight": 400,
+      "letterSpacing": "-0.016em",
+      "sample": "De energietransitie is geen technologisch vraagstuk meer. Het is een coördinatievraagstuk.",
+      "usage": "Een stelling die een heel scherm draagt, hooguit één per pagina. Vloeiend via `maat-stelling`."
+     },
+     {
+      "name": "kop-sectie",
+      "fontSize": "52px",
+      "lineHeight": 1.12,
+      "fontWeight": 400,
+      "letterSpacing": "-0.016em",
+      "sample": "Vier werkvelden waar energie en ruimte samenkomen.",
+      "usage": "De h2 van een sectie. Vloeiend via `maat-kop-sectie`."
+     },
+     {
+      "name": "kop-item",
+      "fontSize": "30px",
+      "lineHeight": 1.16,
+      "fontWeight": 400,
+      "letterSpacing": "-0.01em",
+      "sample": "Gemeenten en provincies",
+      "usage": "De h3 van een kolom, schakel, tegel of projectrij. Vloeiend via `maat-kop-item`."
+     },
+     {
+      "name": "kop-item-klein",
+      "fontSize": "27px",
+      "lineHeight": 1.18,
+      "fontWeight": 400,
+      "letterSpacing": "-0.01em",
+      "sample": "Flexibel transportcontract",
+      "usage": "De h3 waar vier kolommen naast elkaar staan, en de titel van een oplever- of verwijsrij. Vloeiend via `maat-kop-item-klein`."
+     },
+     {
+      "name": "kop-vraag",
+      "fontSize": "26px",
+      "lineHeight": 1.22,
+      "fontWeight": 400,
+      "letterSpacing": "-0.01em",
+      "sample": "Wat is netcongestie precies?",
+      "usage": "De vraag in een vragenblok. Vloeiend via `maat-kop-vraag`."
+     }
+    ]
+   },
+   {
+    "name": "Feiten",
+    "family": "schreefloos",
+    "styles": [
+     {
+      "name": "cijfer",
+      "fontSize": "72px",
+      "lineHeight": 1,
+      "fontWeight": 300,
+      "letterSpacing": "-0.02em",
+      "sample": "35 parken",
+      "usage": "Het ene kengetal van een projectrij, met tabelcijfers. Vloeiend via `maat-cijfer`."
+     },
+     {
+      "name": "inleiding",
+      "fontSize": "20px",
+      "lineHeight": 1.5,
+      "fontWeight": 400,
+      "sample": "Stedior is het advies- en regiebureau voor netcongestie, energy hubs, gebiedsontwikkeling en warmtetransitie.",
+      "usage": "De inleiding onder een h1 of slotuitspraak. Vloeiend via `maat-inleiding`."
+     },
+     {
+      "name": "tekst",
+      "fontSize": "19px",
+      "lineHeight": 1.6,
+      "fontWeight": 400,
+      "sample": "Beleid, bedrijfsvoering, vastgoed en netcapaciteit moeten tegelijk in beweging komen.",
+      "usage": "Lopende tekst naast een sectiekop of stelling. Regels van hooguit `regel-max`. Vloeiend via `maat-tekst`."
+     },
+     {
+      "name": "tekst-klein",
+      "fontSize": "17px",
+      "lineHeight": 1.6,
+      "fontWeight": 400,
+      "sample": "Opslag, sturing of eigen opwek binnen de eigen aansluiting.",
+      "usage": "Tekst in een kolom, rij of antwoord. De kleinste maat voor lopende tekst."
+     },
+     {
+      "name": "tekst-compact",
+      "fontSize": "16px",
+      "lineHeight": 1.5,
+      "fontWeight": 400,
+      "sample": "Van transportschaarste naar een haalbare aansluitroute.",
+      "usage": "De omschrijving op een werkveldtegel, labels in een schema, de voet."
+     },
+     {
+      "name": "bijschrift",
+      "fontSize": "15px",
+      "lineHeight": 1.5,
+      "fontWeight": 400,
+      "sample": "13 in Nederland, 22 daarbuiten",
+      "usage": "Het bijschrift onder een cijfer, het feit rechts in een rij, het kruimelpad en de noot onder een schema."
+     },
+     {
+      "name": "knoptekst",
+      "fontSize": "17px",
+      "lineHeight": "24px",
+      "fontWeight": 600,
+      "sample": "Neem contact op",
+      "usage": "De tekst op een knop en van een tekstlink."
+     },
+     {
+      "name": "navigatietekst",
+      "fontSize": "17px",
+      "lineHeight": "24px",
+      "fontWeight": 500,
+      "letterSpacing": "0.005em",
+      "sample": "Werkvelden",
+      "usage": "De links in de navigatie."
+     }
+    ]
+   }
+  ]
+ },
+ "spacing": {
+  "tokens": [
+   {
+    "name": "ruimte-1",
+    "value": "6px",
+    "usage": "Tussen een cijfer en zijn bijschrift, tussen een woord en zijn pijl."
+   },
+   {
+    "name": "ruimte-2",
+    "value": "14px",
+    "usage": "Tussen kop en tekst binnen één blok."
+   },
+   {
+    "name": "ruimte-3",
+    "value": "24px",
+    "usage": "Tussen alinea's onder elkaar, en de kleinste zijmarge."
+   },
+   {
+    "name": "ruimte-4",
+    "value": "28px",
+    "usage": "Boven een kolom onder zijn lijn, tussen twee acties naast elkaar."
+   },
+   {
+    "name": "ruimte-5",
+    "value": "40px",
+    "usage": "Tussen blokken die onder elkaar vallen op een smal scherm."
+   },
+   {
+    "name": "ruimte-6",
+    "value": "64px",
+    "usage": "De grootste goot tussen kolommen."
+   },
+   {
+    "name": "ruimte-7",
+    "value": "80px",
+    "usage": "De grootste zijmarge, en van sectiekop tot inhoud."
+   },
+   {
+    "name": "ruimte-8",
+    "value": "160px",
+    "usage": "De grootste ruimte boven en onder een sectie."
+   }
+  ]
+ },
+ "radius": {
+  "tokens": [
+   {
+    "name": "recht",
+    "value": "0px",
+    "usage": "Alles: vlakken, foto's, tegels, het schema. De huisstijl is recht."
+   },
+   {
+    "name": "pil",
+    "value": "999px",
+    "usage": "Alleen knoppen."
+   },
+   {
+    "name": "rond",
+    "value": "50%",
+    "usage": "Alleen de lichtpunt: de punt in het logo en op een schakel."
+   }
+  ]
+ },
+ "vloeiend": {
+  "note": "Maten die meeschalen met de breedte van het scherm. Gebruik deze, niet een vaste maat.",
+  "tokens": [
+   {
+    "name": "marge",
+    "value": "clamp(24px, 5.5vw, 80px)",
+    "usage": "Zijmarge van de inhoud, links en rechts."
+   },
+   {
+    "name": "sectie",
+    "value": "clamp(88px, 11vw, 160px)",
+    "usage": "Ruimte boven en onder een sectie."
+   },
+   {
+    "name": "kop-tot-inhoud",
+    "value": "clamp(48px, 5.5vw, 80px)",
+    "usage": "Van een sectiekop tot wat eronder staat."
+   },
+   {
+    "name": "goot",
+    "value": "clamp(32px, 4.4vw, 64px)",
+    "usage": "Tussen kolommen naast elkaar."
+   },
+   {
+    "name": "rij",
+    "value": "clamp(28px, 3.2vw, 44px)",
+    "usage": "Boven en onder de inhoud van een projectrij."
+   },
+   {
+    "name": "rij-klein",
+    "value": "clamp(24px, 2.8vw, 36px)",
+    "usage": "Boven en onder de inhoud van een oplever- of verwijsrij."
+   },
+   {
+    "name": "maat-kop-hero",
+    "value": "clamp(46px, 7.4vw, 106px)",
+    "usage": "Lettergrootte van `kop-hero`."
+   },
+   {
+    "name": "maat-kop-pagina",
+    "value": "clamp(40px, 5.6vw, 80px)",
+    "usage": "Lettergrootte van `kop-pagina`."
+   },
+   {
+    "name": "maat-kop-slot",
+    "value": "clamp(34px, 4.3vw, 62px)",
+    "usage": "Lettergrootte van `kop-slot`."
+   },
+   {
+    "name": "maat-stelling",
+    "value": "clamp(30px, 3.9vw, 56px)",
+    "usage": "Lettergrootte van `stelling`."
+   },
+   {
+    "name": "maat-kop-sectie",
+    "value": "clamp(30px, 3.6vw, 52px)",
+    "usage": "Lettergrootte van `kop-sectie`."
+   },
+   {
+    "name": "maat-kop-item",
+    "value": "clamp(24px, 2.05vw, 30px)",
+    "usage": "Lettergrootte van `kop-item`."
+   },
+   {
+    "name": "maat-kop-item-klein",
+    "value": "clamp(23px, 1.9vw, 27px)",
+    "usage": "Lettergrootte van `kop-item-klein`."
+   },
+   {
+    "name": "maat-kop-vraag",
+    "value": "clamp(22px, 1.8vw, 26px)",
+    "usage": "Lettergrootte van `kop-vraag`."
+   },
+   {
+    "name": "maat-cijfer",
+    "value": "clamp(44px, 5vw, 72px)",
+    "usage": "Lettergrootte van `cijfer`."
+   },
+   {
+    "name": "maat-inleiding",
+    "value": "clamp(17px, 1.4vw, 20px)",
+    "usage": "Lettergrootte van `inleiding`."
+   },
+   {
+    "name": "maat-tekst",
+    "value": "clamp(17px, 1.35vw, 19px)",
+    "usage": "Lettergrootte van `tekst`."
+   }
+  ]
+ },
+ "maten": {
+  "tokens": [
+   {
+    "name": "inhoud-max",
+    "value": "1440px",
+    "usage": "Grootste breedte van de inhoud. Vlakken en foto's lopen door tot de rand van het scherm."
+   },
+   {
+    "name": "regel-max",
+    "value": "36em",
+    "usage": "Langste regel lopende tekst."
+   },
+   {
+    "name": "raakvlak",
+    "value": "44px",
+    "usage": "Kleinste hoogte van alles waar je op klikt of tikt."
+   },
+   {
+    "name": "knop-hoogte",
+    "value": "52px",
+    "usage": "Hoogte van de hoofdknop."
+   },
+   {
+    "name": "haarlijn",
+    "value": "1px",
+    "usage": "Dikte van elke scheidslijn en rand."
+   },
+   {
+    "name": "lichtlijn",
+    "value": "3px",
+    "usage": "Dikte van de `gloed`-lijn boven een tegel en van de focusrand."
+   }
+  ]
+ }
+}
