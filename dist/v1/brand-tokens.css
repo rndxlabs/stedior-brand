@@ -1,5 +1,5 @@
 /* ============================================================
-   Stedior het blauwe uur: tokens, v1.0, 2026-11-27
+   Stedior het blauwe uur: tokens, v1.1, 2026-11-28
 
    GEGENEREERD BESTAND. NIET MET DE HAND BEWERKEN.
    Bron: tokens/v1/brand-tokens.json  →  npm run build
@@ -75,15 +75,15 @@
   --goot: clamp(32px, 4.4vw, 64px);
   --rij: clamp(28px, 3.2vw, 44px);
   --rij-klein: clamp(24px, 2.8vw, 36px);
-  --maat-kop-hero: clamp(46px, 7.4vw, 106px);
-  --maat-kop-pagina: clamp(40px, 5.6vw, 80px);
-  --maat-kop-slot: clamp(34px, 4.3vw, 62px);
-  --maat-stelling: clamp(30px, 3.9vw, 56px);
-  --maat-kop-sectie: clamp(30px, 3.6vw, 52px);
-  --maat-kop-item: clamp(24px, 2.05vw, 30px);
-  --maat-kop-item-klein: clamp(23px, 1.9vw, 27px);
-  --maat-kop-vraag: clamp(22px, 1.8vw, 26px);
-  --maat-cijfer: clamp(44px, 5vw, 72px);
+  --maat-kop-hero: clamp(46px, 6.7vw, 96px);
+  --maat-kop-pagina: clamp(40px, 4.45vw, 64px);
+  --maat-kop-slot: clamp(34px, 3.6vw, 52px);
+  --maat-stelling: clamp(30px, 3.35vw, 48px);
+  --maat-kop-sectie: clamp(30px, 3.05vw, 44px);
+  --maat-kop-item: clamp(24px, 1.8vw, 26px);
+  --maat-kop-item-klein: clamp(23px, 1.67vw, 24px);
+  --maat-kop-vraag: clamp(22px, 1.6vw, 23px);
+  --maat-cijfer: clamp(44px, 4.2vw, 60px);
   --maat-inleiding: clamp(17px, 1.4vw, 20px);
   --maat-tekst: clamp(17px, 1.35vw, 19px);
   /* maten */
@@ -99,16 +99,16 @@
 }
 
 /* tekststijlen: Uitspraken */
-.kop-hero { font-family: var(--font-schreef); font-size: 106px; line-height: 1; font-weight: 400; letter-spacing: -0.022em; }
-.kop-pagina { font-family: var(--font-schreef); font-size: 80px; line-height: 1.02; font-weight: 400; letter-spacing: -0.022em; }
-.kop-slot { font-family: var(--font-schreef); font-size: 62px; line-height: 1.05; font-weight: 400; letter-spacing: -0.02em; }
-.stelling { font-family: var(--font-schreef); font-size: 56px; line-height: 1.14; font-weight: 400; letter-spacing: -0.016em; }
-.kop-sectie { font-family: var(--font-schreef); font-size: 52px; line-height: 1.12; font-weight: 400; letter-spacing: -0.016em; }
-.kop-item { font-family: var(--font-schreef); font-size: 30px; line-height: 1.16; font-weight: 400; letter-spacing: -0.01em; }
-.kop-item-klein { font-family: var(--font-schreef); font-size: 27px; line-height: 1.18; font-weight: 400; letter-spacing: -0.01em; }
-.kop-vraag { font-family: var(--font-schreef); font-size: 26px; line-height: 1.22; font-weight: 400; letter-spacing: -0.01em; }
+.kop-hero { font-family: var(--font-schreef); font-size: 96px; line-height: 1; font-weight: 400; letter-spacing: -0.022em; }
+.kop-pagina { font-family: var(--font-schreef); font-size: 64px; line-height: 1.02; font-weight: 400; letter-spacing: -0.022em; }
+.kop-slot { font-family: var(--font-schreef); font-size: 52px; line-height: 1.05; font-weight: 400; letter-spacing: -0.02em; }
+.stelling { font-family: var(--font-schreef); font-size: 48px; line-height: 1.14; font-weight: 400; letter-spacing: -0.016em; }
+.kop-sectie { font-family: var(--font-schreef); font-size: 44px; line-height: 1.12; font-weight: 400; letter-spacing: -0.016em; }
+.kop-item { font-family: var(--font-schreef); font-size: 26px; line-height: 1.16; font-weight: 400; letter-spacing: -0.01em; }
+.kop-item-klein { font-family: var(--font-schreef); font-size: 24px; line-height: 1.18; font-weight: 400; letter-spacing: -0.01em; }
+.kop-vraag { font-family: var(--font-schreef); font-size: 23px; line-height: 1.22; font-weight: 400; letter-spacing: -0.01em; }
 /* tekststijlen: Feiten */
-.cijfer { font-family: var(--font-schreefloos); font-size: 72px; line-height: 1; font-weight: 300; letter-spacing: -0.02em; }
+.cijfer { font-family: var(--font-schreefloos); font-size: 60px; line-height: 1; font-weight: 300; letter-spacing: -0.02em; }
 .inleiding { font-family: var(--font-schreefloos); font-size: 20px; line-height: 1.5; font-weight: 400; }
 .tekst { font-family: var(--font-schreefloos); font-size: 19px; line-height: 1.6; font-weight: 400; }
 .tekst-klein { font-family: var(--font-schreefloos); font-size: 17px; line-height: 1.6; font-weight: 400; }
